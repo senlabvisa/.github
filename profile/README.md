@@ -45,16 +45,24 @@ Démocratiser l'accès à l'expérimentation scientifique au Sénégal en rempla
 | [`sen-lab-analytics-service`](https://github.com/senlabvisa/sen-lab-analytics-service) | XP, badges, dashboards |
 | [`sen-lab-shared-types`](https://github.com/senlabvisa/sen-lab-shared-types) | DTOs TypeScript partagés |
 
-## Démarrage en 1 commande
+## Démarrer en 4 commandes
+
+Prérequis : [Docker Desktop](https://www.docker.com/products/docker-desktop/) installé **et lancé**, et Git. Dans un dossier vide :
 
 ```bash
+mkdir senlabvisa && cd senlabvisa
 git clone https://github.com/senlabvisa/sen-lab-infra.git
-cd sen-lab-infra && cat README.md
+./sen-lab-infra/scripts/bootstrap.sh
+./up.sh
 ```
 
-Le README de [`sen-lab-infra`](https://github.com/senlabvisa/sen-lab-infra) explique en détail comment cloner les 11 repos puis lancer toute la stack via Docker en une seule commande (`./up.sh`).
+`bootstrap.sh` clone les 10 autres dépôts côte à côte ; `./up.sh` construit et lance toute la stack (5 à 15 minutes la première fois). Ouvre ensuite **http://localhost:13050** et connecte-toi avec `lycee-limamou/moussa` / `moussa123`.
 
-À la fin du démarrage, le frontend est accessible sur **http://localhost:13050**.
+Pour récupérer les dernières modifications de tous les dépôts : `./sen-lab-infra/scripts/bootstrap.sh` puis `./up.sh`.
+
+Le guide complet (comptes de test, commandes, dépannage) est dans le README de [`sen-lab-infra`](https://github.com/senlabvisa/sen-lab-infra).
+
+> Ne clone pas un dépôt isolé : aucun ne se lance seul.
 
 ## Ancrage local
 
