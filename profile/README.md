@@ -47,6 +47,8 @@ Démocratiser l'accès à l'expérimentation scientifique au Sénégal en rempla
 
 ## Démarrer en 4 commandes
 
+**Version actuelle : [v1.0.0](https://github.com/senlabvisa/sen-lab-infra/releases/tag/v1.0.0)** — 87 TP en 3D, atlas anatomique, démarrage simplifié, compatible Windows. La même étiquette est posée sur les 11 dépôts.
+
 Prérequis : [Docker Desktop](https://www.docker.com/products/docker-desktop/) installé **et lancé**, et Git. Dans un dossier vide :
 
 ```bash
@@ -59,6 +61,8 @@ git clone https://github.com/senlabvisa/sen-lab-infra.git
 `bootstrap.sh` clone les 10 autres dépôts côte à côte ; `./up.sh` construit et lance toute la stack (5 à 15 minutes la première fois). Ouvre ensuite **http://localhost:13050** et connecte-toi avec `lycee-limamou/moussa` / `moussa123`.
 
 Pour récupérer les dernières modifications de tous les dépôts : `./sen-lab-infra/scripts/bootstrap.sh` puis `./up.sh`.
+
+**Un script échoue chez toi (Windows sans bash, par exemple) ?** Tout se fait aussi avec Git et Docker seuls, en une commande `docker compose` et sans fichier `.env` : suis la [méthode manuelle](https://github.com/senlabvisa/sen-lab-infra#si-les-scripts-ne-marchent-pas--la-méthode-manuelle), commandes Windows (PowerShell) comprises.
 
 Le guide complet (comptes de test, commandes, dépannage) est dans le README de [`sen-lab-infra`](https://github.com/senlabvisa/sen-lab-infra).
 
